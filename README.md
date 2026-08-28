@@ -1,7 +1,7 @@
 # <p align="center">Hi there, I'm Laxmi! 👋</p>
 
 <p align="center">
-  <b>Frontend Developer | Full Stack Developer | Continuous Learner</b>
+  <b>Frontend Developer | Web Enthusiast | Continuous Learner</b>
   <br>
   <i>"Turning ideas into beautiful web experiences."</i>
 </p>
