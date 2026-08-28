@@ -1,9 +1,6 @@
-# laxmi809
 # <p align="center">Hi there, I'm Laxmi! 👋</p>
 
 <p align="center">
-  <img src="https://media.licdn.com/dms/image/v2/D4D03AQEhcK3P56CTvw/profile-displayphoto-scale_400_400/B4DZ1IElp0JMAg-/0/1775030657975?e=1789603200&v=beta&t=ijdAqrR3VTs75xsmH2d8u36iT3S4cucrRqlzgUZhaow" alt="Laxmi!" width="250px" align="right"/>
-  <br>
   <b>Frontend Developer | Web Enthusiast | Continuous Learner</b>
   <br>
   <i>"Turning ideas into beautiful web experiences."</i>
